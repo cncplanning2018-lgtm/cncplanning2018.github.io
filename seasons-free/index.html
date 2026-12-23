@@ -1,32 +1,37 @@
+
 <!DOCTYPE html>
 <html>
   <head>
-  <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
-<script src="https://raw.githack.com/AR-js-org/AR.js/3.4.7/aframe/build/aframe-ar.js"></script>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aframe-extras@7.5.4/dist/aframe-extras.min.js"></script>
+    <script src="https://raw.githack.com/AR-js-org/AR.js/3.4.7/aframe/build/aframe-ar.js"></script>
   </head>
+
   <body style="margin: 0px; overflow: hidden;">
     <a-scene embedded arjs="debugUIEnabled: false;">
-      
+
       <a-assets>
         <a-asset-item id="seasons-model" src="SantaWave.glb"></a-asset-item>
       </a-assets>
 
-  <a-marker type="pattern" url="pattern-seasons.patt">
+      <a-marker type="pattern" url="pattern-seasons.patt">
 
-  <a-entity rotation="-30 0 0">
+        <a-entity rotation="-30 0 0">
 
-    <a-entity 
-      gltf-model="#seasons-model" 
-      scale="4.0 4.0 4.0" 
-      position="0 0 0"
-      animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
-    </a-entity>
+          <a-entity
+            gltf-model="#seasons-model"
+            scale="4.0 4.0 4.0"
+            position="0 0 0"
+            animation-mixer="clip: *; loop: repeat"
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
+          </a-entity>
 
-  </a-entity>
+        </a-entity>
 
-</a-marker>
+      </a-marker>
 
       <a-entity camera></a-entity>
+
     </a-scene>
   </body>
 </html>
