@@ -11,7 +11,7 @@
     <a-scene embedded arjs="debugUIEnabled: false;">
 
       <a-assets>
-        <a-asset-item id="seasons-model" src="SantaWave.glb"></a-asset-item>
+        <a-asset-item id="seasons-model" src="Kagami_Mochi.glb"></a-asset-item>
       </a-assets>
 
       <a-marker type="pattern" url="pattern-seasons.patt">
@@ -22,8 +22,7 @@
             gltf-model="#seasons-model"
             scale="4.0 4.0 4.0"
             position="0 0 0"
-            animation-mixer="clip: *; loop: repeat"
-            animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
+            animation-mixer="clip: *; loop: repeat">
           </a-entity>
 
         </a-entity>
